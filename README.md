@@ -4,7 +4,7 @@ An AI-powered media authenticity and deepfake detection application built with R
 
 ## Features
 
-- **Image Analysis**: Upload images for AI-powered deepfake detection
+- **Image Analysis**: Upload images for deepfake detection
 - **Video Frame Analysis**: Analyze video content for manipulation
 - **Authenticity Scoring**: Get detailed authenticity scores and verdicts
 - **Detection Reports**: Comprehensive reports with detection points and technical analysis
@@ -14,7 +14,7 @@ An AI-powered media authenticity and deepfake detection application built with R
 - **Frontend**: React 18, TypeScript, Vite
 - **Styling**: Tailwind CSS, shadcn/ui components
 - **Backend**: Supabase Edge Functions
-- **AI Analysis**: Gemini 2.5 Pro for media analysis
+
 
 ## Getting Started
 
